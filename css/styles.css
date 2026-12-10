@@ -1,0 +1,296 @@
+/*
+Student: Tara Edwards 
+CIS151-300 Final Project 
+CSS Style Sheet
+*/
+
+/* Css Reset */
+/* CSS reset for browser display consistency */
+body, header, nav, main, footer, h1, div, img, ul, dt, figure, figcaption, video {
+	margin:0;
+	padding: 0;
+	border: 0;
+}
+
+/* Style rules for body */
+body {
+	background-color: #fffdd0;
+}
+
+/* Style rules for images */
+img {
+	max-width: 100%;
+	display: block;
+}
+
+/* Style rule for box sizing applies to all elements */
+* {
+	box-sizing: border-box;
+}
+
+/* Style rules for mobile viewport */
+
+/* Style rule for header */
+header {
+	top: 0;
+	background-color: #2586d6;
+	height: 110px;
+}
+
+/* to center the header image (0 is for top and bottom, auto is for left and right margins.
+auto centers the content */
+header img {
+		margin: 0 auto;
+}
+
+/*Style rules for navigation area*/
+nav {
+	padding: 0;
+	margin-bottom: 2%;
+}
+
+nav ul {
+	list-style-type: none;
+	text-align: center;
+}
+
+nav li {
+	font-size: 1.75em;
+	font-family: "Fira Sans", sans-serif;
+	border-top: 1px solid #fffdd0;
+}
+
+nav li:first-child {
+	border-top: none;
+}
+
+/* text-decoration property is used to remove the underline from the nav links*/
+nav li a {
+	display: block;
+	color: #2586d6;
+	padding: 0.2em 1em;
+	text-decoration: none;
+}
+
+/*show mobile class, hide tablet-desktop class*/
+
+.mobile {
+	display: block;
+}
+
+.tablet-desktop {
+	display: none;
+}
+
+/*Style rules for main content*/
+main {
+	background-color: #fffdd0;
+	padding: 2%;
+	font-size: 1.15em;
+	font-family: "Noto Serif", serif;
+}
+
+dt {
+	font-weight: bold;
+	font-size: 1.25em;
+}
+
+video {
+	max-width: 450px;
+	margin: 0 auto 4%;
+}
+
+presentation {
+	max-width: 450px;
+	margin 0 auto 4%;
+}
+
+
+/*to style a class, use a period before the class name*/
+.hours {
+	list-style-type: none;
+	margin-left: 10%;
+	font-size: 1.15em;
+	font-weight: bold;
+}
+
+.map {
+	border: 8px solid #2586d6;
+}
+
+.frame {
+	position: relative;
+	max-width: 450px;
+	margin: 2% auto;
+}
+
+/*making the position absolute in relation to the relative position of .frame will overlay the text over the image */
+.pic-text {
+	position: absolute;
+	bottom: 0;
+	background: rgba(0, 0, 0, 0.5);
+	color: #fffdd0;
+	width: 100%;
+	padding: 20px;
+	text-align: center;
+	font-family: "Fira Sans", sans-serif;
+	font-size: 1.5em;
+	font-weight: bold;
+}
+
+/*to style an id selector, begin with the # symbol*/
+#form {
+	margin-top: 2%;
+	background-color: rgba(37, 134, 214, .55);
+	padding: 2%;
+}
+
+#form h3 {
+	text-align: center;
+}
+
+/* Style rules for form elements */
+fieldset, input, select, textarea {
+	margin-bottom: 2%;
+}
+
+fieldset legend {
+	font-weight: bold;
+	font-size: 1.25em;
+}
+
+label {
+	display: block;
+	padding-top: 3%;
+}
+
+form #submit {
+	margin: 0 auto;
+	border: none;
+	display: block;
+	padding: 2%;
+	background-color: #b3b3b3;
+	font-size: 1em;
+	border-radius: 10px;
+}
+
+
+/*Style rules for footer content*/
+footer p {
+	font-size: 0.75em;
+	text-align: center;
+	padding: 0 1em;
+}
+
+footer p a {
+	text-decoration: none;
+}
+
+
+
+/* Media Query for Tablet Viewport */
+@media screen and (min-width: 630px), print {
+	/* Tablet Viewport: show tablet-desktop class, hide mobile class */
+	.tablet-desktop {
+		display: block;
+	}
+	
+	.mobile {
+		display: none;
+	}
+	
+	/* Tablet Viewport: Style rule for header */
+	header {
+		padding-bottom: 1%;
+	}
+	
+	/* Tablet Viewport: Style rules for nav area */
+	nav li {
+		border-top: none;
+		display: inline-block;
+		border-right: 2px solid #2586d6;
+	}
+
+	
+	/* removes the right border from the last nav item */
+	nav li:last-child {
+		border-right: none;
+	}
+	
+	nav li a {
+		padding: 0.1em 0.5em;
+	}
+	
+
+
+	/* Tablet Viewport: Style rules for main content area */
+	.grid {
+		display: grid;
+		grid-template-columns: auto auto auto;
+		grid-gap: 20px
+	}
+	
+	.pic-text {
+		font-size: 1em;
+		padding: 10px;
+	}
+
+/* Media Query for Desktop Viewport */
+
+@media screen and (min-width: 1015px), print {
+
+		
+		/* Desktop Viewport: Style rules for the nav area */
+
+		nav li a:hover {
+			color: #fffdd0;
+			background-color: #2586d6;
+		}
+		
+		/* Desktop viewport: style rules for main content */
+		/*use the clear property to stop floating an element*/
+		main {
+			clear: left;
+		}
+		video {
+			max-width: 100%;
+			margin: 0 auto 4%;
+		}
+		
+		video {
+			max-width: 100%;
+			margin: 0 auto 4%;
+		}
+		
+		#docs {
+			text-align: center;
+		}
+		
+		.pic-text {
+			font-size: 1.5em;
+			padding: 20px;
+		}
+		
+		.frame:hover {
+			opacity: .9;
+			box-shadow: 8px 8px 10px #2586d6;
+		}
+		
+/* Media Query - Large Desktop Viewports */
+@media screen and (min-width: 1921px) {
+	
+	#container {
+		width: 1920px;
+		margin: 0 auto;
+	}
+}
+
+
+/* Media Query for Print */
+@media print {
+	
+	body {
+		background-color: #fff;
+		color: #000;
+	}
+
